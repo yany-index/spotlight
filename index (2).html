@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="Spotlight" content="width=device-width, initial-scale=1.0">
+  <title>Spotlight S.A.S </title>
+  <style>
+    /* General */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #f8f9fa;
+      color: #222;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(90deg, #1e3a8a, #9333ea);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      flex-wrap: wrap;
+    }
+
+    header .logo img {
+      width: 120px;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #facc15;
+    }
+
+    /* Slider */
+    .slider {
+      position: relative;
+      max-width: 100%;
+      overflow: hidden;
+    }
+
+    .slides {
+      display: flex;
+      transition: transform 0.6s ease;
+    }
+
+    .slide {
+      min-width: 100%;
+      height: 600px; /* más alto y cuadrado */
+    }
+
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* mantiene proporciones y recorta si es necesario */
+    }
+
+    .controls {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 20px;
+      transform: translateY(-50%);
+      font-size: 2rem;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* CTA */
+    .cta {
+      text-align: center;
+      padding: 50px 20px;
+      background: #e0f2fe;
+    }
+
+    .cta h1 {
+      font-size: 2.5rem;
+      color: #1e3a8a;
+    }
+
+    .cta p {
+      margin: 15px 0;
+      font-size: 1.1rem;
+    }
+
+    .cta .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #9333ea;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .cta .btn:hover {
+      background: #1e3a8a;
+    }
+
+    /* Servicios */
+    .servicios {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .servicios h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      color: #111827;
+    }
+
+    .servicios-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .servicio {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 280px;
+      padding: 20px;
+    }
+
+    .servicio img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .servicio h3 {
+      margin: 15px 0 10px;
+    }
+
+    /* Footer */
+    footer {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    /* Responsivo */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .servicio {
+        width: 90%;
+      }
+
+      .slide {
+        height: 400px; /* más pequeño en celulares */
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="IMAGENES/LOGO 1 PNG.png" alt="Logo">
+    </div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Slider -->
+  <section class="slider">
+    <div class="slides">
+      <div class="slide"><img src="IMAGENES/imagen baja 1 (1).jpeg" alt="Slide 1"></div>
+      <div class="slide"><img src="IMAGENES/imagen baja 2.jpeg" alt="Slide 2"></div>
+      <div class="slide"><img src="IMAGENES/imagen baja 3.jpeg" alt="Slide 3"></div>
+    </div>
+    <div class="controls">
+      <span class="prev">&#10094;</span>
+      <span class="next">&#10095;</span>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h1>Bienvenido a Spotlight</h1>
+    <p>Impulsamos tu negocio con diseño, marketing y tecnología donde te ofrecemos personas con el suficiente conocimiento.</p>
+    <a href="#servicios" class="btn">Ver Servicios</a>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="servicios">
+    <h2>Nuestros Servicios</h2>
+    <div class="servicios-container">
+      <div class="servicio">
+        <img src="https://picsum.photos/id/1025/400/200" alt="Servicio 1">
+        <h3>Diseño Gráfico</h3>
+        <p>te ofrecemos tener logos, imagenes con buena calidad..</p>
+      </div>
+      <div class="servicio">
+        <img src="https://picsum.photos/id/1035/400/200" alt="Servicio 2">
+        <h3>Marketing Digital</h3>
+        <p>Estrategias para crecer en redes sociales y localmente.</p>
+      </div>
+      <div class="servicio">
+        <img src="https://picsum.photos/id/1041/400/200" alt="Servicio 3">
+        <h3>Páginas Web</h3>
+        <p>Desarrollamos sitios modernos y responsivos para tu negocio.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Spotlight - Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Script slider -->
+  <script>
+    let index = 0;
+    const slides = document.querySelectorAll(".slide");
+    const total = slides.length;
+    const prev = document.querySelector(".prev");
+    const next = document.querySelector(".next");
+    const slidesContainer = document.querySelector(".slides");
+
+    function showSlide(i) {
+      index = (i + total) % total;
+      slidesContainer.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    prev.addEventListener("click", () => showSlide(index - 1));
+    next.addEventListener("click", () => showSlide(index + 1));
+
+    setInterval(() => showSlide(index + 1), 4000);
+  </script>
+</body>
+</html>
+
